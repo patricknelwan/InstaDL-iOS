@@ -1,0 +1,2 @@
+RAPIDAPI_HOST = instagram-scraper-stable-api.p.rapidapi.com
+RAPIDAPI_KEY = SET_AT_BUILD_TIME
